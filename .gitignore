@@ -1,0 +1,28 @@
+# deps / build
+node_modules/
+dist/
+build/
+.tmp/
+.cache/
+
+# secrets
+.env
+*.env
+*.pem
+*.pfx
+*.p12
+*.key
+*.crt
+*.cer
+*.keystore
+*.jks
+.local/
+**/.local/
+
+# bancos locais
+*.sqlite
+*.db
+
+# SO
+.DS_Store
+Thumbs.db
